@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 10px 20px;
+}
+
+.logo {
+  color: #ff4d00;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  color: white;
+  margin: 0 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nav-links button:hover {
+  color: #ff4d00;
+}
+
+.content {
+  padding: 20px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+form button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #ff4d00;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
